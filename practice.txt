@@ -2,4 +2,4 @@ The git init command creates a new Git repository.
 
 
 
-//The git init command creates a new Git repository.
+//The git init command creates a new Git.
